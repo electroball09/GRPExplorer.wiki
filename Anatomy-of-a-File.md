@@ -17,7 +17,7 @@ Compressed:
 In the compressed version the first field includes the 4 bytes for the decompressed size.  I would assume this is because the compressed data is read from disk and then is decompressed verbatim in memory.  In my program the decompression happens as the data is being read from the disk.
 
 ### Header
-Every file has a length-prefixed list of references to other file keys, to be used in loading and unloading the file.  Every file this list references must be loaded in addition to this file.
+Every file has a length-prefixed list of references to other file keys, to be used in loading and unloading the file.  Every file this list references must be loaded in addition to this file. (See: [[Loading Files|Loading Files]])
 
 The header may contain invalid references (e.g. reference to key `0xFFFFFFFF`), these can be skipped.  The header can also have a length of `0`; this just means the file doesn't need any other files to function (however, other files may need this file to function).
 
