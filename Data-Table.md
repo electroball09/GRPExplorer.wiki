@@ -21,7 +21,7 @@ ColumnType:
 | --- | --- | --- |
 | `0x01` | Int | integer | 
 | `0x02` | Float | float |
-| `0x03` | String | string (null-terminated |
+| `0x03` | String | string (null-terminated) |
 | `0x04` | AssetKey | reference to an asset file's unique key |
 
 ### Information
