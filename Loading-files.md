@@ -15,6 +15,6 @@ After every necessary file has been determined and loaded, then an initializatio
 Let's say you want to load a character model.  The procedure would look something like this:
 
 1. Load the model file, including reference list and payload.
-2. Using the reference list, load all necessary files (skeleton and material).
+2. Using the reference list, load all necessary additional files (skeleton and material).
   2a. Every model has a [[material|Material File]] and every material has a set of textures and a shader, so those need to be recursively loaded as well
 3. The model is then initialized, applying the skeleton and material to the model.
