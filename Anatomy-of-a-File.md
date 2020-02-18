@@ -3,8 +3,18 @@ Every file in contained in a bigfile is separated into a header and a payload.  
 ### Size prefix
 Depending on whether or not this file was compressed, the size can be one of two things:
 
-1. If not compressed, the prefix is simply a 4 byte integer of the length of the file (not including any 8-byte padding).
-2. If compressed, the prefix is a 4-byte integer of the physical size of the file compressed, and then a 4-byte integer of the size the file should be after decompression.
+Uncompressed:  
+| Size | Description |
+| --- | --- |
+| 4 | Simply the size of the file without padding |
+
+Compressed:  
+| Size | Description |
+| --- | --- |
+| 4 | The size of the compressed file data |
+| 4 | The size of the file after decompression |
+
+In the compressed version the first field includes the 4 bytes for the decompressed size.  I would assume this is because the compressed data is read from disk and then is decompressed verbatim in memory.  In my program the decompression happens as the data is being read from the disk.
 
 ### Header
 Every file has a length-prefixed list of references to other file keys, to be used in loading and unloading the file.  Every file this list references must be loaded in addition to this file.
