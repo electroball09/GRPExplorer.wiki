@@ -1,3 +1,3 @@
-Index:
+Important pages:
 
-1. Anatomy of a Bigfile
+ * [[Anatomy of a Bigfile|Anatomy of a Bigfile]]
