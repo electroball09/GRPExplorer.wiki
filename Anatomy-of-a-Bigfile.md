@@ -24,7 +24,7 @@ The bigfile header contains information about the bigfile itself, including the 
 
 
 ### File allocation table
-See [[File allocation entry|File allocation entry]]
+See [[File Allocation Table]]
 
 ### Folder table
 [Structure is here](https://github.com/electroball09/GRPExplorer/blob/master/GRPExplorerLib/BigFile/Versions/BigFileVersion_GRP.cs#L108)
