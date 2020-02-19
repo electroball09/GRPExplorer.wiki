@@ -10,7 +10,7 @@ Every curve begins with a single 4-byte version identifier, and each version is 
 | 4 | Full curve |
 
 ### Version 0 - Constant Curve
-This version only stores a single value after the version, which means the curve is a flat line.  The value is a single `float`.  No extra data is stored in this version of a curve.
+This version only stores a single `float` value after the version number.  The value corresponds to the Y value of a single keyframe, meaning curves in this format are flat lines.
 
 ### Version 2 - Simple curve
 This version stores a variable length of X/Y pairs, without any tangents.  
