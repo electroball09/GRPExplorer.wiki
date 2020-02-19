@@ -10,7 +10,7 @@ Each entry is structured as follows:
 | Offset | 4 | 8-byte aligned offset into the data segment |
 | Key | 4 | Unique identifier per file used by file structure and code to reference this file |
 | Unk_01 | 4 | Unknown (further research needed) |
-| File Type | 2 | File type identifier (see [[File Types | File Types]] |
+| File Type | 2 | File type identifier (see [[File Types]]) |
 | Folder | 2 | Folder identifier this file is contained in |
 | Time Stamp | 4 | Presumably the time stamp this file was packaged into the bigfile | 
 | Flags (?) | 4 | File flags (further research needed) |
