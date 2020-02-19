@@ -7,7 +7,7 @@ Data Table header:
 | --- | --- | --- |
 | NumColumns | `int` | Number of columns in the data table | 
 | NumRows | `int` | Number of rows in the data table |
-| Columns[] | ColumnDescriptor | An array of the column descriptors in the data table |
+| Columns | `ColumnDescriptor[]` | An array of the column descriptors in the data table |
 
 ColumnDescriptor:
 | Name | Type | Description | 
