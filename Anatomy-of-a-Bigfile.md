@@ -18,7 +18,7 @@ At some point in Yeti's lifetime Ubisoft added the ability to split the bigfile 
 
 
 ### Bigfile header
-[Structure is here](https://github.com/electroball09/GRPExplorer/blob/master/GRPExplorerLib/BigFile/BigFileMetadata.cs#L12)
+[Structure is here](https://github.com/electroball09/GRPExplorer/blob/master/GRPExplorerLib/BigFile/BigFileMetadata.cs#L60)
 
 The bigfile header contains information about the bigfile itself, including the version, and more importantly, the number of files and folders contained within.
 
