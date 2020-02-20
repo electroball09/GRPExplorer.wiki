@@ -2,17 +2,17 @@ Curve files plot curves using keyframes on a simple 2D graph.  Generally this is
 
 ## Specification
 
-Every curve begins with a single 4-byte version identifier, and each version is formatted differently.  As far as I know there are 3 versions:  
+Every curve begins with a single 4-byte format identifier, and each version is formatted differently.  As far as I know there are 3 formats:  
 | ID | Description |
 | --- | --- |
 | 0 | Constant curve |
 | 2 | Simple curve |
 | 4 | Full curve |
 
-### Version 0 - Constant Curve
-This version only stores a single `float` value after the version number.  The value corresponds to the Y value of a single keyframe, meaning curves in this format are flat lines.
+### Format 0 - Constant Curve
+This format only stores a single `float` value after the version number.  The value corresponds to the Y value of a single keyframe, meaning curves in this format are flat lines.
 
-### Version 2 - Simple curve
+### Format 2 - Simple curve
 This version stores a variable length of X/Y pairs, without any tangents.  
 | Name | Type | Description |
 | --- | --- | --- |
@@ -25,8 +25,8 @@ SimpleKeyframe:
 | X | `float` | This keyframe's position on the X axis | 
 | Y | `float` | This keyframe's position on the Y axis |
 
-### Version 4
-This version stores a fully-featured set of keyframes with X/Y position as well as incoming and outgoing tangents.  
+### Format 4
+This format stores a fully-featured set of keyframes with X/Y position as well as incoming and outgoing tangents.  
 | Name | Type | Description |
 | --- | --- | --- |
 | NumKeyframes | `short` | Number of keyframes in this curve |
